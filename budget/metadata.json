@@ -1,0 +1,5 @@
+{
+  "name": "Dynamic Budget Management Dashboard",
+  "description": "A high-performance BI dashboard for tracking budget execution, comparing categories, and monitoring monthly expenditures with real-time alerts.",
+  "requestFramePermissions": []
+}
